@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Albums of the Week</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Familjen+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Albums of the Week</h1>
+  <div class="who" id="who" role="group" aria-label="Show picks by"></div>
+</header>
+<main class="wall" id="wall"></main>
+<dialog id="view" aria-label="Album list">
+  <div class="shade"></div>
+  <div class="stage"><div class="art" id="art"></div></div>
+  <section class="side" id="side">
+    <div class="bar"><h2 id="listTitle"></h2><button class="close" id="close">Back to the wall</button></div>
+    <ol id="list"></ol>
+  </section>
+</dialog>
+<script src="albums.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
